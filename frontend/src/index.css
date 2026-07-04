@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-50: #fdf4f0;
+  --color-brand-100: #fbe4da;
+  --color-brand-200: #f5c6b0;
+  --color-brand-300: #eda380;
+  --color-brand-400: #e07f52;
+  --color-brand-500: #d1602f;
+  --color-brand-600: #b04a22;
+  --color-brand-700: #8c3a1c;
+  --color-brand-800: #6c2e18;
+  --color-brand-900: #522514;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+}
+
+#root {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
